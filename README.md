@@ -8,7 +8,6 @@ This repository contains a **Tableau dashboard** that helps visualize patterns i
 
 ## 📷 Dashboard Preview
 
-![Uber Dashboard Preview](https://raw.githubusercontent.com/Saharia120/uber-dashboard-analysis/main/dashboard.png)
 
 > *Screenshot of the dashboard visualization — shows how the visuals look before opening in Tableau.*
 
