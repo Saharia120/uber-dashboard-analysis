@@ -60,6 +60,3 @@ Feel free to:
 
 ---
 
-## 📌 Notes
-
-A good README helps others understand your work quickly. Screenshots make your dashboard easier to browse right on GitHub.
