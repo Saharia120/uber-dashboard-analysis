@@ -1,62 +1,78 @@
 # Uber Dashboard Analysis
 
-> 📊 Visual exploration of Uber ride data using a Tableau dashboard.
-
-This repository contains a **Tableau dashboard** that helps visualize patterns in Uber ride data. You can *preview the dashboard below* and download the workbook to explore interactively in Tableau Public or Tableau Desktop.
-
----
+📊 An interactive Tableau dashboard for analyzing Uber ride data and exploring patterns in bookings, revenue, ride distance, pickup locations, days, and hours.
 
 ## 📷 Dashboard Preview
 
-
-> *Screenshot of the dashboard visualization — shows how the visuals look before opening in Tableau.*
-
----
+![Uber Dashboard](./Uber%20dashboard.png)
 
 ## 📌 Project Overview
 
-This project uses **Tableau** to build an interactive dashboard that allows you to explore Uber ride data visually. The dashboard highlights trends such as ride distribution, time‑based patterns, and other insights.
+This project uses **Tableau** to build an interactive dashboard for analyzing Uber ride data.
 
-GitHub **cannot render Tableau dashboards interactively** in the browser, so you’ll need Tableau to interact with the visuals.
+The dashboard provides an overview of booking activity, revenue patterns, ride distances, pickup locations, and time-based trends.
 
----
+## 📊 Dashboard Features
+
+The dashboard includes:
+
+- Total Bookings
+- Total Revenue
+- Average Booking Value
+- Average Ride Distance
+- Monthly Booking Trends
+- Monthly Revenue Trends
+- Revenue by Top Pickup Locations
+- Bookings by Day of the Week
+- Bookings by Hour
+- Average Fare by Ride Distance
+- Fare vs. Distance Analysis
+- Trip Distance Distribution
+
+## 🎛️ Interactive Filters
+
+The dashboard includes filters that allow users to explore the data by:
+
+- Date
+- Pickup Location
+
+These filters dynamically update the dashboard visualizations.
+
+## 🛠️ Tools Used
+
+- **Tableau** – Dashboard development and data visualization
+- **Data Analysis** – Identifying trends and patterns in ride data
 
 ## 📂 Repository Contents
 
 | File | Description |
-|------|-------------|
-| `Uber .twb` | Tableau workbook with dashboard design |
-| `Uber dashboard.png` | Static preview image of the dashboard |
+|---|---|
+| `Uber .twb` | Tableau workbook |
+| `Uber dashboard.png` | Dashboard preview image |
 | `README.md` | Project documentation |
-
----
 
 ## 🚀 How to View the Dashboard
 
-To open the dashboard:
+1. Download the `Uber .twb` workbook from this repository.
+2. Open the workbook using **Tableau Desktop** or a compatible Tableau application.
+3. Interact with the filters and visualizations to explore the data.
 
-1. **Download the `Uber .twb` file** from this repo.  
-2. Open it with:
-   - **Tableau Public** (free), or  
-   - **Tableau Desktop** (paid)
+## 💡 Key Takeaways
 
-Once opened, you can interact with the filters, charts, and insights just like a live dashboard.
+The dashboard can be used to explore:
 
----
+- How booking volume changes throughout the year
+- Which pickup locations generate higher revenue
+- Which days and hours have higher booking activity
+- How average fare varies across different ride distances
+- The distribution of trip distances
+- The relationship between ride distance and booking value
 
-## 💡 Tips & Suggestions
+## 📌 Future Improvements
 
-✔ If you want **anyone to view the dashboard in a browser without downloading Tableau**, consider publishing it to **Tableau Public** and adding the public link here.  
-✔ You can add *more screenshots* to show specific charts or insights from the data.
+Potential improvements to the project include:
 
----
-
-## 👍 Want to Improve This Project?
-
-Feel free to:
-- Add dataset files (if allowed) for others to explore.
-- Write about the *key insights* you found in the dashboard.
-- Include instructions or scripts you used to *prepare the data* before visualization.
-
----
-
+- Publishing the dashboard to **Tableau Public** for browser-based interaction
+- Adding more detailed KPIs
+- Adding additional filters and drill-downs
+- Including more data-driven insights and observations
